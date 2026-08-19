@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: async-security-fix
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.rikkeipay: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{20} - %msg%n"
